@@ -6,7 +6,7 @@ I build reliable APIs, background jobs and production systems for distributed te
 
 📍 Taiwan · 13:00–23:00 GMT+8 · 7–8 h of the CET/CEST workday · Open to international remote roles or contracts
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://drive.google.com/file/d/1DLhEfZ1f2Id39poz2CLL_M3grFCd_5np/view?usp=drive_link" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://drive.google.com/file/d/1pHB6HxH8wLFIZ1xDC9Qb-ctvcue6EPQf/view?usp=sharing" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
