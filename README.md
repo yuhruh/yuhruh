@@ -16,7 +16,7 @@ I build reliable APIs, background jobs and production systems for distributed te
 
 ## 💼 Now
 
-**Full-Stack Software Engineer (Contract)**, early-stage US startup (independent contractor, remote), since 2026.07. TypeScript · NestJS · PostgreSQL · React · React Native. More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfolio</a>.
+**Full-Stack Software Engineer**, early-stage US startup (independent contractor, remote), since 2026.07. TypeScript · NestJS · PostgreSQL · React · React Native. More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfolio</a>.
 
 ## 🚀 Case studies
 
