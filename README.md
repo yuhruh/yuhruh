@@ -24,9 +24,9 @@ Replaced my family's Google Sheet. Rails 8.1 · PostgreSQL · Hotwire · Web Pus
 
 - **Sheet to product:** shared ledgers, one-step bill entry by scanning a Taiwan bill's barcodes (or reading a bill PDF or photo), recurring bills that never duplicate, and a preview-then-commit CSV import that is safe to re-run.
 - **Bills that fill themselves in:** a daily job syncs gas bills from the utility's site; electricity and water bills arrive as forwarded e-bill emails, read through the Gmail API only when the company signed them. Each bill is matched to its period, never added twice, and marked paid when the company says so.
-- **Supplies and run-out forecasts:** household stock from product barcodes, Taiwan e-invoice QR codes and invoice PDFs, with each item's usage rate, run-out date and a restock alert in time to buy more.
+- **Supplies and run-out forecasts:** household stock from product barcodes, Taiwan e-invoice QR codes and invoice PDFs, with each item's usage rate, run-out date and a restock alert in time to buy more, plus a where-to-buy view that ranks brands and stores by price per piece.
 - **Reliable reminders:** one daily digest per member in their own time zone, by Web Push, email and in-app inbox. Unique indexes act as locks so a double run never sends twice.
-- **Operations and testing:** encrypted weekly database backups plus a Google Drive backup; about 730 Minitest tests with Brakeman, RuboCop and dependency audits in CI; security-scan findings fixed as they come in.
+- **Operations and testing:** encrypted weekly database backups plus a Google Drive backup; about 740 Minitest tests with Brakeman, RuboCop and dependency audits in CI; security-scan findings fixed as they come in.
 
 <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a> · <a href="https://household-tracker.up.railway.app" target="_blank">Live app (invite-only)</a>
 
@@ -43,7 +43,7 @@ Rails 8.1 · PostgreSQL · Hotwire · Hotwire Native (Kotlin) · Firebase Cloud 
 ## 🌱 Open Source
 
 - **SerpApi client libraries:** <a href="https://github.com/serpapi/serpapi-ruby/pull/48" target="_blank">serpapi-ruby #48</a> (merged): corrected the README's async section, since `search_archive` does not block. Docs fixes open in <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a> and <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>.
-- **GitNexus:** <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">#4152</a> (open): restore web chat history across page reloads. <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">#4147</a> (open): replace scattered `console.log` calls with a dev-only debug logger.
+- **GitNexus:** <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">#4147</a> (merged): replace scattered `console.log` calls with a dev-only debug logger. <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">#4152</a> (open, in review): restore web chat history across page reloads.
 - **Rails:** <a href="https://github.com/rails/rails/pull/58866" target="_blank">rails/rails #58866</a> (open): fix for extended deterministic queries on encrypted attributes that also use `normalizes`. <a href="https://github.com/svenfuchs/rails-i18n/pull/1171" target="_blank">rails-i18n #1171</a> (merged): missing zh-TW keys and translations.
 
 ## 🛠️ Skill Set
