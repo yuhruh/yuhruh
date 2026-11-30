@@ -1,13 +1,20 @@
-## Hi, I'm Rita 👋 😺
+## Hi, I'm Rita (Yu Ru) Huang 👋 😺
 
-**Full-stack / Backend Engineer · Remote (EU hours)** · TypeScript · Node.js · NestJS · Ruby on Rails · PostgreSQL
+**Backend-focused Full-stack Engineer · Remote, EU hours**
 
-I build reliable APIs, background jobs and production systems for distributed teams. Before software, I spent ten years in process and R&D engineering, running product development with teams in Taiwan, Germany and the U.S. and tracing real-world problems to their root cause.
+I build backend systems that fail loudly, not silently: APIs, background jobs and integrations that teams can trust in production.
 
-🕘 **Hours:** 06:00–16:00 CET (07:00–17:00 CEST) · 7–8 h overlap with the EU workday (13:00–23:00 Taiwan)<br>
-🤝 **Open to:** Full-time via EOR (Deel, Remote, Oyster) or B2B contract (monthly invoicing) · No visa sponsorship needed<br>
-🎯 **Focus:** Full-stack or backend · Not considering gambling or crypto<br>
-🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic conversational)
+I build TypeScript/NestJS and Ruby on Rails backends on PostgreSQL, currently for an early-stage US startup shipping on web, iOS and Android. Before software, I spent ten years as a process and R&D engineer in electronic materials, working with teams in Taiwan, Germany and the US. Root-cause analysis is still how I approach every bug.
+
+📍 **Location:** Taiwan (GMT+8) · Remote only; open to occasional travel to a European office<br>
+🕘 **EU overlap:** 7–8 hours every working day · 09:00–16:00 CET / 09:00–17:00 CEST<br>
+🤝 **Engagement:** Full-time via EOR (Deel, Remote, Oyster) or B2B contract, invoiced monthly · No visa sponsorship needed<br>
+✅ **Availability:** Available now<br>
+🎯 **Focus:** Backend or full-stack · TypeScript, NestJS, Ruby on Rails, PostgreSQL<br>
+🧭 **Background:** Professional software engineer since Jul 2026 · Building and running my own production apps since 2023 · 10 years in process and R&D engineering before that<br>
+🌍 **Cross-border work:** 5 years leading product development with teams in Germany and the US<br>
+🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic)<br>
+🏭 **Best fit:** B2B SaaS, developer tools, manufacturing, climate & materials, health and pet care · Teams of ~5–50 · Not considering gambling or crypto
 
 🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
@@ -19,7 +26,14 @@ I build reliable APIs, background jobs and production systems for distributed te
 
 ## 💼 Now
 
-**Full-Stack Software Engineer**, early-stage US startup (independent contractor, remote), since 2026.07. TypeScript · NestJS · PostgreSQL · React · React Native. More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfolio</a>.
+**Full-Stack Software Engineer**, early-stage US startup (independent contractor, remote), since 2026.07. ~20–50 person team, consumer app on web, iOS and Android, joined mid-project. TypeScript · NestJS · PostgreSQL · React · React Native.
+
+- **Backend & data model:** NestJS REST endpoints and PostgreSQL schema changes; consolidated business rules that had drifted apart across clients into one server-side resolver; in-app purchases on iOS and Android.
+- **Type-safe contracts:** a TypeScript code-generation pipeline that emits Swift and Kotlin from one schema, replacing hand-maintained type definitions across three platforms.
+- **Integration reliability:** per-device delivery receipts for push notifications; webhook and inbound-email handlers that used to report success while dropping data now surface failures.
+- **Production debugging:** QA-reported bugs owned end to end, from root cause to tested builds on all three platforms.
+
+More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfolio</a>.
 
 ## 🚀 Case studies
 
