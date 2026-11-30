@@ -6,7 +6,8 @@ I build reliable APIs, background jobs and production systems for distributed te
 
 🕘 **Hours:** 06:00–16:00 CET (07:00–17:00 CEST) · 7–8 h overlap with the EU workday (13:00–23:00 Taiwan)<br>
 🤝 **Open to:** Full-time via EOR (Deel, Remote, Oyster) or B2B contract (monthly invoicing) · No visa sponsorship needed<br>
-🎯 **Focus:** Full-stack or backend · Not considering gambling or crypto
+🎯 **Focus:** Full-stack or backend · Not considering gambling or crypto<br>
+🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic conversational)
 
 🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
