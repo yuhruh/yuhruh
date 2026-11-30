@@ -1,12 +1,14 @@
 ## Hi, I'm Rita 👋 😺
 
-**Backend & Full-Stack Software Engineer** · TypeScript · Node.js · NestJS · Ruby on Rails · PostgreSQL
+**Full-stack / Backend Engineer · Remote (EU hours)** · TypeScript · Node.js · NestJS · Ruby on Rails · PostgreSQL
 
-I build reliable APIs, background jobs and production systems for distributed teams. Before software, I spent ten years in process and R&D engineering, doing root-cause analysis on real-world data.
+I build reliable APIs, background jobs and production systems for distributed teams. Before software, I spent ten years in process and R&D engineering, running product development with teams in Taiwan, Germany and the U.S. and tracing real-world problems to their root cause.
 
-📍 Taiwan · 13:00–23:00 GMT+8 · 7–8 h of the CET/CEST workday · Open to international remote roles or contracts
+🕘 **Hours:** 06:00–16:00 CET (07:00–17:00 CEST) · 7–8 h overlap with the EU workday (13:00–23:00 Taiwan)<br>
+🤝 **Open to:** Full-time via EOR (Deel, Remote, Oyster) or B2B contract (monthly invoicing) · No visa sponsorship needed<br>
+🎯 **Focus:** Full-stack or backend · Not considering gambling or crypto
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://drive.google.com/file/d/1pHB6HxH8wLFIZ1xDC9Qb-ctvcue6EPQf/view?usp=sharing" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
@@ -38,9 +40,15 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 
 ## 🌱 Open Source
 
-- **SerpApi client libraries:** <a href="https://github.com/serpapi/serpapi-ruby/pull/48" target="_blank">serpapi-ruby #48</a> (merged): corrected the README's async section, since `search_archive` does not block. Docs fixes open in <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a> and <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>.
-- **GitNexus:** <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">#4147</a> (merged): replace scattered `console.log` calls with a dev-only debug logger. <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">#4152</a> (open, in review): restore web chat history across page reloads.
-- **Rails:** <a href="https://github.com/rails/rails/pull/58866" target="_blank">rails/rails #58866</a> (open): fix for extended deterministic queries on encrypted attributes that also use `normalizes`. <a href="https://github.com/svenfuchs/rails-i18n/pull/1171" target="_blank">rails-i18n #1171</a> (merged): missing zh-TW keys and translations.
+**Merged**
+- <a href="https://github.com/svenfuchs/rails-i18n/pull/1171" target="_blank">svenfuchs/rails-i18n #1171</a>: missing zh-TW keys and translations.
+- <a href="https://github.com/serpapi/serpapi-ruby/pull/48" target="_blank">serpapi/serpapi-ruby #48</a>: corrected the README's async section, since `search_archive` does not block.
+- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">GitNexus #4147</a>: replace scattered `console.log` calls with a dev-only debug logger.
+
+**In review**
+- <a href="https://github.com/rails/rails/pull/58866" target="_blank">rails/rails #58866</a>: fix for extended deterministic queries on encrypted attributes that also use `normalizes`.
+- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads.
+- <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a> and <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: docs fixes.
 
 ## 🛠️ Skill Set
 
@@ -54,8 +62,8 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 
 ## 🧭 Before software
 
-- **Software Engineering Training & Independent Projects (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program and built the two apps above.
-- **Isola Group, Global Process Engineer (2018–2023):** led international product development across Taiwan, Germany and the U.S.; traced production defects and process bottlenecks to their root causes and made the fixes last.
+- **Software Engineering Training & Independent Projects (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program (2019.04 – 2025.11, part-time while working, full-time from 2023.05) and built the two apps above.
+- **Isola Group, Global Process Engineer (2018–2023):** led international product development across Taiwan, Germany and the U.S., coordinating R&D, production and customer teams across time zones; traced production defects and process bottlenecks to their root causes and made the fixes last.
 - **Nan Ya Plastics, R&D → QA → Technical Support Engineer (2013–2017):** copper-foil quality project with an NT$3.0M/month revenue increase; a new measurement method that cut deviation 60%; 10 patent specifications across Asia-Pacific.
 - **Education:** M.S. Chemistry, National Taiwan University · B.S. Chemistry, National Tsing Hua University
 
