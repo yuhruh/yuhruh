@@ -11,12 +11,11 @@ I build TypeScript/NestJS and Ruby on Rails backends on PostgreSQL, currently fo
 🤝 **Engagement:** Full-time via EOR (Deel, Remote, Oyster) or B2B contract, invoiced monthly · No visa sponsorship needed<br>
 ✅ **Availability:** Available now<br>
 🎯 **Focus:** Backend or full-stack · TypeScript, NestJS, Ruby on Rails, PostgreSQL<br>
-🧭 **Background:** Professional software engineer since Jul 2026 · Building and running my own production apps since 2023 · 10 years in process and R&D engineering before that<br>
-🌍 **Cross-border work:** 5 years leading product development with teams in Germany and the US<br>
+🧭 **Background:** Building and running my own production apps since 2023 · Software engineer at a US startup since Jul 2026 · 10 years in process and R&D engineering before that<br>
 🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic)<br>
 🏭 **Best fit:** B2B SaaS, developer tools, manufacturing, climate & materials, health and pet care · Teams of ~5–50 · Not considering gambling or crypto
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261205" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261206" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
@@ -49,6 +48,14 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
+## 🤝 Collaborative work
+
+### 🧪 Lab management system · volunteer contributor (2026.11 – present)
+The internal web app a university chemistry lab runs on: chemical and supply inventory, instrument booking, safety sign-offs and cleaning rotas. Working in the owner's codebase, I tied instrument usage logs to bookings behind a safety-sign-off gate, built an admin approval flow for chemical categories (Apps Script backend and PostgreSQL schema, with backend tests), and redesigned about a dozen pages for desktop and phone.
+Google Apps Script · JavaScript · PostgreSQL (Supabase) · Vercel
+
+<a href="https://yuhruh.github.io/#projects" target="_blank">Before/after video on my portfolio</a> (demo data; the code is private)
+
 ## ✍️ Writing
 
 - <a href="https://yuhruh.github.io/notes/one-reminder-a-day/" target="_blank">One reminder a day, even when the job runs twice</a>: unique indexes as locks, and push that only counts as delivered when the phone confirms it.
@@ -77,7 +84,7 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 
 ## 🧭 Before software
 
-- **Software Engineering Training & Independent Projects (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program (2019.04 – 2025.11, part-time while working, full-time from 2023.05) and built the two apps above.
+- **Software Engineering Training & Independent Projects (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program (2019.04 – 2025.11, part-time while working, full-time from 2023.05) and built Household Tracker and Pet Tracker.
 - **Isola Group, Global Process Engineer (2018–2023):** led international product development across Taiwan, Germany and the U.S., coordinating R&D, production and customer teams across time zones; traced production defects and process bottlenecks to their root causes and made the fixes last.
 - **Nan Ya Plastics, R&D → QA → Technical Support Engineer (2013–2017):** copper-foil quality project with an NT$3.0M/month revenue increase; a new measurement method that cut deviation 60%; 10 patent specifications across Asia-Pacific.
 - **Education:** M.S. Chemistry, National Taiwan University · B.S. Chemistry, National Tsing Hua University
