@@ -42,6 +42,8 @@ Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~765 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
+**Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data).
+
 ### 🐈 Pet Tracker (2025.12 – present)
 For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, AI-read health records and a monthly price scraper. In daily use.
 Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~700 tests
