@@ -50,6 +50,8 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
+**Try it:** <a href="https://pet-feeding-tracker-v4.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `PetDemo-uuAe2026` (a sample cat with made-up feedings).
+
 ## 🤝 Collaborative work
 
 ### 🧪 Lab management system · volunteer contributor (2026.11 – present)
