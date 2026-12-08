@@ -15,7 +15,7 @@ I build TypeScript/NestJS and Ruby on Rails backends on PostgreSQL, currently fo
 🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic)<br>
 🏭 **Best fit:** B2B SaaS, developer tools, manufacturing, climate & materials, health and pet care · Teams of ~5–50 · Not considering gambling or crypto
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261206.2" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261208.2" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
@@ -37,20 +37,20 @@ More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfo
 ## 🚀 Case studies
 
 ### 🏠 Household Tracker (2026.10 – present)
-Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts and a supplies tracker that forecasts run-out dates. In daily use.
-Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~765 tests
+Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, and a supplies tracker that forecasts run-out dates and lets a mistaken use be undone. In daily use.
+Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~790 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
-**Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data).
+**Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data). Account settings, deletions, invitations, Google and Drive links, utility logins and photo uploads are locked for it; everything else works.
 
 ### 🐈 Pet Tracker (2025.12 – present)
 For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, AI-read health records and a monthly price scraper. In daily use.
-Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~700 tests
+Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~730 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
-**Try it:** <a href="https://pet-feeding-tracker-v4.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `PetDemo-uuAe2026` (a sample cat with made-up feedings).
+**Try it:** <a href="https://pet-feeding-tracker-v4.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `PetDemo-uuAe2026` (a sample cat with made-up feedings). Profile and sign-in settings, deletions, invitations, share links and Drive backups are locked for it; everything else works.
 
 ## 🤝 Collaborative work
 
@@ -63,6 +63,7 @@ Google Apps Script · JavaScript · PostgreSQL (Supabase) · Vercel
 ## ✍️ Writing
 
 - <a href="https://yuhruh.github.io/notes/one-reminder-a-day/" target="_blank">One reminder a day, even when the job runs twice</a>: unique indexes as locks, and push that only counts as delivered when the phone confirms it.
+- <a href="https://yuhruh.github.io/notes/time-zones-web-and-mobile/" target="_blank">What I learned debugging time-zone issues across web and mobile</a>: six bugs from Pet Tracker, from 9am reminders arriving at 5pm to an hour lost to daylight saving time.
 
 ## 🌱 Open Source
 
