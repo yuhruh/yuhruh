@@ -8,7 +8,7 @@ TypeScript/NestJS and Rails backends on PostgreSQL, currently for an early-stage
 
 ✅ **Available now** · 📍 **Taiwan** GMT+8 · 🕘 **7–8 h** EU overlap (09:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B** or Taiwan EOR · ✈️ **No visa** needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261210.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261210.2" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
@@ -48,7 +48,7 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 ## 🤝 Collaborative work
 
 ### 🧪 ICCLab lab management system · volunteer contributor (2026.11 – present)
-The internal web app a university chemistry research lab runs on: chemical and supply inventory, instrument booking, safety sign-offs, cleaning rotas, training and a member guide. Working in the owner's codebase, I tied instrument usage logs to bookings behind a safety-sign-off gate, built an admin approval flow for chemical categories (Apps Script backend and PostgreSQL schema, with backend tests), and redesigned 13 pages and the header for desktop and phone in one consistent style, which the owner has since carried over to three admin pages. I also fixed a crash on phones, made modules retry when a stale cached copy fails to load, and moved the stylesheet onto shared color variables.
+The internal web app a university chemistry research lab runs on: chemical and supply inventory, instrument booking, safety sign-offs, cleaning rotas, training and a member guide. Working in the owner's codebase, I tied instrument usage logs to bookings behind a safety-sign-off gate, built an admin approval flow for chemical categories (Apps Script backend and PostgreSQL schema, with backend tests), redesigned 13 pages and the header for desktop and phone in one consistent style, which the owner has since carried over to three admin pages, and rebuilt the member guide as topic cards, an orientation board, a graduation roadmap and tutorial cards. I also fixed a crash on phones, made modules retry when a stale cached copy fails to load, and moved the stylesheet onto shared color variables.
 Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11 pull requests, then ~40 direct commits
 
 <a href="https://yuhruh.github.io/#projects" target="_blank">Two-minute before/after video on my portfolio</a> (demo data; the code is private)
@@ -67,8 +67,8 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 
 **In review**
 - <a href="https://github.com/rails/rails/pull/58866" target="_blank">rails/rails #58866</a>: fix for extended deterministic queries on encrypted attributes that also use `normalizes`.
-- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads.
-- <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a> and <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: docs fixes.
+- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; review passed, in the merge queue.
+- <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a> and <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: docs fixes, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key.
 
 ## 🛠️ Skill Set
 
