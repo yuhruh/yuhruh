@@ -4,18 +4,11 @@
 
 I build backend systems that fail loudly, not silently: APIs, background jobs and integrations that teams can trust in production.
 
-I build TypeScript/NestJS and Ruby on Rails backends on PostgreSQL, currently for an early-stage US startup shipping on web, iOS and Android. Before software, I spent ten years as a process and R&D engineer in electronic materials, working with teams in Taiwan, Germany and the US. Root-cause analysis is still how I approach every bug.
+TypeScript/NestJS and Rails backends on PostgreSQL, currently for an early-stage US startup on web, iOS and Android, after ten years as a process and R&D engineer.
 
-📍 **Location:** Taiwan (GMT+8) · Remote only; open to occasional travel to a European office<br>
-🕘 **EU overlap:** 7–8 hours every working day · 09:00–16:00 CET / 09:00–17:00 CEST<br>
-🤝 **Engagement:** Full-time via EOR (Deel, Remote, Oyster) or B2B contract, invoiced monthly · No visa sponsorship needed<br>
-✅ **Availability:** Available now<br>
-🎯 **Focus:** Backend or full-stack · TypeScript, NestJS, Ruby on Rails, PostgreSQL<br>
-🧭 **Background:** Building and running my own production apps since 2023 · Software engineer at a US startup since Jul 2026 · 10 years in process and R&D engineering before that<br>
-🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic)<br>
-🏭 **Best fit:** B2B SaaS, developer tools, manufacturing, climate & materials, health and pet care · Teams of ~5–50 · Not considering gambling or crypto
+✅ **Available now** · 📍 **Taiwan** GMT+8 · 🕘 **7–8 h** EU overlap (09:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B** or Taiwan EOR · ✈️ **No visa** needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261209.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261210.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
@@ -89,10 +82,18 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 
 ## 🧭 Before software
 
-- **Software Engineering Training & Independent Projects (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program (2019.04 – 2025.11, part-time while working, full-time from 2023.05) and built Household Tracker and Pet Tracker.
+- **Software Engineering Training & Independent Product Development (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program (2019.04 – 2025.11, part-time while working, full-time from 2023.05) and built Household Tracker and Pet Tracker.
 - **Isola Group, Global Process Engineer (2018–2023):** led international product development across Taiwan, Germany and the U.S., coordinating R&D, production and customer teams across time zones; traced production defects and process bottlenecks to their root causes and made the fixes last.
 - **Nan Ya Plastics, R&D → QA → Technical Support Engineer (2013–2017):** copper-foil quality project with an NT$3.0M/month revenue increase; a new measurement method that cut deviation 60%; 10 patent specifications across Asia-Pacific.
 - **Education:** M.S. Chemistry, National Taiwan University · B.S. Chemistry, National Tsing Hua University
 
-## 😎 Fun Facts
+## 😎 About me
+
+📍 **Location:** Taiwan (GMT+8) · Remote only; open to occasional travel to a European office<br>
+🤝 **Engagement:** Full-time B2B contracting or employment through a Taiwan-supported EOR arrangement · No relocation or visa sponsorship required<br>
+🎯 **Focus:** Backend or full-stack · TypeScript, NestJS, Ruby on Rails, PostgreSQL<br>
+🧭 **Background:** Building and running my own production apps since 2023 · Software engineer at a US startup since Jul 2026 · 10 years in process and R&D engineering before that<br>
+🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic)<br>
+🏭 **Best fit:** B2B SaaS, developer tools, manufacturing, climate & materials, health and pet care · Teams of ~5–50 · Not considering gambling or crypto
+
 In my downtime, I love researching cat 😼 behavior, doing core exercises 💪, and practicing yoga.
