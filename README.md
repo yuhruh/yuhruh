@@ -8,7 +8,7 @@ TypeScript/NestJS and Rails backends on PostgreSQL, currently for an early-stage
 
 ✅ **Available now** · 📍 **Taiwan** GMT+8 · 🕘 **7–8 h** EU overlap (09:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B** or Taiwan EOR · ✈️ **No visa** needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261210.2" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261211.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
@@ -30,8 +30,8 @@ More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfo
 ## 🚀 Case studies
 
 ### 🏠 Household Tracker (2026.10 – present)
-Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, and a supplies tracker that forecasts run-out dates and lets a mistaken use be undone. In daily use.
-Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~790 tests
+Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, and a supplies tracker that forecasts run-out dates, logs several used at once and lets a mistaken use be undone. In daily use.
+Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~800 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
