@@ -68,7 +68,9 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 **In review**
 - <a href="https://github.com/rails/rails/pull/58866" target="_blank">rails/rails #58866</a>: fix for extended deterministic queries on encrypted attributes that also use `normalizes`.
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; review passed, in the merge queue.
-- <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a> and <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: docs fixes, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key.
+- <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: README install steps and supported C++ versions, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key; the maintainer confirmed the changes.
+- <a href="https://github.com/serpapi/serpapi-cpp/pull/13" target="_blank">serpapi-cpp #13</a>: follow-up the maintainer asked for in #8, rewriting the README's Docker section around the rake tasks CI runs.
+- <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a>: remove leftovers of the removed engine types from the docs.
 
 ## 🛠️ Skill Set
 
