@@ -30,8 +30,8 @@ More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfo
 ## 🚀 Case studies
 
 ### 🏠 Household Tracker (2026.10 – present)
-Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, and a supplies tracker that forecasts run-out dates, logs several used at once and lets a mistaken use be undone. In daily use.
-Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~800 tests
+Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, a supplies tracker that forecasts run-out dates and confirms each use in place with Undo, and a fuel log that scans a gas station's e-invoice and works out km/L and the real price per litre. In daily use.
+Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~820 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
