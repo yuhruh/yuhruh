@@ -8,7 +8,7 @@ TypeScript/NestJS and Rails backends on PostgreSQL, currently for an early-stage
 
 ✅ **Available now** · 📍 **Taiwan** GMT+8 · 🕘 **7–8 h** EU overlap (09:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B** or Taiwan EOR · ✈️ **No visa** needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261212.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261213.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 ## 🧩 What I do
 
@@ -30,16 +30,16 @@ More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfo
 ## 🚀 Case studies
 
 ### 🏠 Household Tracker (2026.10 – present)
-Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, a supplies tracker that forecasts run-out dates and confirms each use in place with Undo, and a fuel log that scans a gas station's e-invoice and works out km/L and the real price per litre. In daily use.
-Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~820 tests
+Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, a supplies tracker that forecasts run-out dates, confirms each use in place with Undo and says whether a pack will be used up before it expires, and a fuel log that scans a gas station's e-invoice, works out km/L and the real price per litre, and imports years of old fill-ups from another app's backup. In daily use.
+Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~930 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
 **Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data). Account settings, deletions, invitations, Google and Drive links, utility logins and photo uploads are locked for it; everything else works.
 
 ### 🐈 Pet Tracker (2025.12 – present)
-For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, AI-read health records and a monthly price scraper. In daily use.
-Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~730 tests
+For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, AI-read health records, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
+Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~750 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
@@ -66,6 +66,7 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">GitNexus #4147</a>: replace scattered `console.log` calls with a dev-only debug logger.
 
 **In review**
+- taskdesk <a href="https://github.com/taskdeskdev/taskdesk/pull/2037" target="_blank">#2037</a>, <a href="https://github.com/taskdeskdev/taskdesk/pull/2047" target="_blank">#2047</a>, <a href="https://github.com/taskdeskdev/taskdesk/pull/2053" target="_blank">#2053</a>: CI shellchecks every shell script, found with git instead of a fixed list (including the ones that run as root on servers), with one pinned shellcheck version, and `grep -q` taken out of pipes under `pipefail`, where SIGPIPE could turn a match into "not found".
 - <a href="https://github.com/rails/rails/pull/58866" target="_blank">rails/rails #58866</a>: fix for extended deterministic queries on encrypted attributes that also use `normalizes`.
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; review passed, in the merge queue.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: README install steps and supported C++ versions, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key; the maintainer confirmed the changes.
