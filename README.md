@@ -67,7 +67,6 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 
 **In review**
 - taskdesk <a href="https://github.com/taskdeskdev/taskdesk/pull/2037" target="_blank">#2037</a>, <a href="https://github.com/taskdeskdev/taskdesk/pull/2047" target="_blank">#2047</a>, <a href="https://github.com/taskdeskdev/taskdesk/pull/2053" target="_blank">#2053</a>: CI shellchecks every shell script, found with git instead of a fixed list (including the ones that run as root on servers), with one pinned shellcheck version, and `grep -q` taken out of pipes under `pipefail`, where SIGPIPE could turn a match into "not found".
-- <a href="https://github.com/rails/rails/pull/58866" target="_blank">rails/rails #58866</a>: fix for extended deterministic queries on encrypted attributes that also use `normalizes`.
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; review passed, in the merge queue.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: README install steps and supported C++ versions, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key; the maintainer confirmed the changes.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/13" target="_blank">serpapi-cpp #13</a>: follow-up the maintainer asked for in #8, rewriting the README's Docker section around the rake tasks CI runs.
