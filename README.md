@@ -61,13 +61,14 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 ## 🌱 Open Source
 
 **Merged**
+- <a href="https://github.com/taskdeskdev/taskdesk/pull/2047" target="_blank">taskdesk #2047</a>: CI shellchecks every shell script, found with git instead of a fixed list, including the server scripts that run as root, kit hooks and git hooks; a syntax error in any file now fails the step.
 - <a href="https://github.com/svenfuchs/rails-i18n/pull/1171" target="_blank">svenfuchs/rails-i18n #1171</a>: missing zh-TW keys and translations.
 - <a href="https://github.com/serpapi/serpapi-ruby/pull/48" target="_blank">serpapi/serpapi-ruby #48</a>: corrected the README's async section, since `search_archive` does not block.
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">GitNexus #4147</a>: replace scattered `console.log` calls with a dev-only debug logger.
 
 **In review**
-- taskdesk <a href="https://github.com/taskdeskdev/taskdesk/pull/2037" target="_blank">#2037</a>, <a href="https://github.com/taskdeskdev/taskdesk/pull/2047" target="_blank">#2047</a>, <a href="https://github.com/taskdeskdev/taskdesk/pull/2053" target="_blank">#2053</a>: CI shellchecks every shell script, found with git instead of a fixed list (including the ones that run as root on servers), with one pinned shellcheck version, and `grep -q` taken out of pipes under `pipefail`, where SIGPIPE could turn a match into "not found".
-- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; review passed, in the merge queue.
+- <a href="https://github.com/taskdeskdev/taskdesk/pull/2053" target="_blank">taskdesk #2053</a>: CI pins one shellcheck version (0.12.0) and takes `grep -q` out of pipes under `pipefail`, where SIGPIPE could turn a match into "not found".
+- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; CI passed, waiting for the maintainer's review.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: README install steps and supported C++ versions, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key; the maintainer confirmed the changes.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/13" target="_blank">serpapi-cpp #13</a>: follow-up the maintainer asked for in #8, rewriting the README's Docker section around the rake tasks CI runs.
 - <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a>: remove leftovers of the removed engine types from the docs.
