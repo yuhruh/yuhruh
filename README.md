@@ -61,6 +61,7 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 ## 🌱 Open Source
 
 **Merged**
+- <a href="https://github.com/taskdeskdev/taskdesk/pull/3044" target="_blank">taskdesk #3044</a>: the Mac update check greps the quarantine flags without a pipe, so under `pipefail` a SIGPIPE can no longer hide a quarantine flag left inside the app.
 - <a href="https://github.com/taskdeskdev/taskdesk/pull/2047" target="_blank">taskdesk #2047</a>: CI shellchecks every shell script, found with git instead of a fixed list, including the server scripts that run as root, kit hooks and git hooks; a syntax error in any file now fails the step.
 - <a href="https://github.com/svenfuchs/rails-i18n/pull/1171" target="_blank">svenfuchs/rails-i18n #1171</a>: missing zh-TW keys and translations.
 - <a href="https://github.com/serpapi/serpapi-ruby/pull/48" target="_blank">serpapi/serpapi-ruby #48</a>: corrected the README's async section, since `search_archive` does not block.
