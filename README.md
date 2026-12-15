@@ -68,7 +68,7 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">GitNexus #4147</a>: replace scattered `console.log` calls with a dev-only debug logger.
 
 **In review**
-- <a href="https://github.com/taskdeskdev/taskdesk/pull/2053" target="_blank">taskdesk #2053</a>: CI pins one shellcheck version (0.12.0) and takes `grep -q` out of pipes under `pipefail`, where SIGPIPE could turn a match into "not found".
+- <a href="https://github.com/taskdeskdev/taskdesk/pull/2053" target="_blank">taskdesk #2053</a>: CI pins one shellcheck version (0.12.0) and takes `grep -q` out of pipes under `pipefail`, where SIGPIPE could turn a match into "not found"; kept open for later by the maintainer.
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; CI passed, waiting for the maintainer's review.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: README install steps and supported C++ versions, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key; the maintainer confirmed the changes.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/13" target="_blank">serpapi-cpp #13</a>: follow-up the maintainer asked for in #8, rewriting the README's Docker section around the rake tasks CI runs.
