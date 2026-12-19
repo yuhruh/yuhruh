@@ -57,6 +57,7 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 
 ## ✍️ Writing
 
+- <a href="https://yuhruh.github.io/notes/dont-return-success-after-dropping-data/" target="_blank">Why a webhook handler shouldn't return success after silently dropping data</a>: a `2xx` is a promise; give every incoming message a recorded outcome, and refuse what should come back.
 - <a href="https://yuhruh.github.io/notes/one-reminder-a-day/" target="_blank">One reminder a day, even when the job runs twice</a>: unique indexes as locks, and push that only counts as delivered when the phone confirms it.
 - <a href="https://yuhruh.github.io/notes/time-zones-web-and-mobile/" target="_blank">What I learned debugging time-zone issues across web and mobile</a>: six bugs from Pet Tracker, from 9am reminders arriving at 5pm to an hour lost to daylight saving time.
 
