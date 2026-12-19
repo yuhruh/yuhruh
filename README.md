@@ -31,7 +31,7 @@ More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfo
 
 ### 🏠 Household Tracker (2026.10 – present)
 Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, a supplies tracker that forecasts run-out dates, confirms each use in place with Undo and says whether a pack will be used up before it expires, and a fuel log that scans a gas station's e-invoice, works out km/L and the real price per litre, and imports years of old fill-ups from another app's backup. In daily use.
-Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~930 tests
+Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,030 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
@@ -39,7 +39,7 @@ Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~930 tests
 
 ### 🐈 Pet Tracker (2025.12 – present)
 For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, AI-read health records, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
-Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~750 tests
+Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~780 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
