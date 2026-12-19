@@ -41,7 +41,7 @@ Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,030 tests
 
 ### 🐈 Pet Tracker (2025.12 – present)
 For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, AI-read health records, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
-Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~780 tests
+Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~790 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
