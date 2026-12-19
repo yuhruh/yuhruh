@@ -91,13 +91,17 @@ function stats(c) {
     prs: c.totalPullRequestContributions,
     issues: c.totalIssueContributions,
     reviews: c.totalPullRequestReviewContributions,
-    // Private = contributions in private repos the token can see, plus those it can't (restricted).
-    private: c.restrictedContributionsCount + [
-      "commitContributionsByRepository", "pullRequestContributionsByRepository",
-      "issueContributionsByRepository", "pullRequestReviewContributionsByRepository",
-    ].reduce((sum, k) => sum + (c[k] || [])
-      .filter((r) => r.repository.isPrivate)
-      .reduce((a, r) => a + r.contributions.totalCount, 0), 0),
+    // Private = everything not in a public repo. Private repos may be missing from the per-repo
+    // lists (a read:user token sees them only in the totals), so subtract the public ones instead.
+    private: c.restrictedContributionsCount
+      + c.totalCommitContributions + c.totalPullRequestContributions
+      + c.totalIssueContributions + c.totalPullRequestReviewContributions
+      - [
+        "commitContributionsByRepository", "pullRequestContributionsByRepository",
+        "issueContributionsByRepository", "pullRequestReviewContributionsByRepository",
+      ].reduce((sum, k) => sum + (c[k] || [])
+        .filter((r) => !r.repository.isPrivate)
+        .reduce((a, r) => a + r.contributions.totalCount, 0), 0),
     current, longest,
     best: Math.max(...days.map((d) => d.contributionCount)),
     active: days.filter((d) => d.contributionCount > 0).length,
