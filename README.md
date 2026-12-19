@@ -4,11 +4,15 @@
 
 I build backend systems that fail loudly, not silently: APIs, background jobs and integrations that teams can trust in production.
 
-TypeScript/NestJS and Rails backends on PostgreSQL, currently for an early-stage US startup on web, iOS and Android, after ten years as a process and R&D engineer.
+Backend-focused Full-Stack Engineer with professional experience building TypeScript/NestJS APIs, PostgreSQL data models, and cross-platform integrations for production applications.
+
+Experienced in consolidating business logic, improving webhook and background-job reliability, and building maintainable systems with automated testing.
+
+Previously spent 10 years in international process and R&D engineering, bringing strong root-cause analysis, data-driven problem-solving, and cross-functional collaboration.
 
 ✅ **Available now** · 📍 **Taiwan** GMT+8 · 🕘 **7–8 h** EU overlap (09:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B** or Taiwan EOR · ✈️ **No visa** needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261219.3" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261219.4" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 <img src="./contributions.svg" alt="GitHub contributions, last 12 months" width="100%">
 
