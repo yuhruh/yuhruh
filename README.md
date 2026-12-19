@@ -10,6 +10,8 @@ TypeScript/NestJS and Rails backends on PostgreSQL, currently for an early-stage
 
 🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261215.2" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
+<img src="./contributions.svg" alt="GitHub contributions, last 12 months" width="100%">
+
 ## 🧩 What I do
 
 - **APIs and data models:** NestJS and Rails services on PostgreSQL, with business rules enforced in one place on the server.
