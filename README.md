@@ -54,7 +54,7 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 ## 🤝 Collaborative work
 
 ### 🧪 ICCLab lab management system · volunteer contributor (2026.11 – present)
-The internal web app a university chemistry research lab runs on: chemical and supply inventory, instrument booking, safety sign-offs, cleaning rotas, training and a member guide. Working in the owner's codebase, I tied instrument usage logs to bookings behind a safety-sign-off gate (finishing early frees the rest of the slot), built an admin approval flow for chemical categories (Apps Script backend and PostgreSQL schema, with backend tests), redesigned 13 pages and the header for desktop and phone in one consistent style, which the owner has since carried over to three admin pages, and rebuilt the member guide as topic cards, an orientation board, a graduation roadmap and tutorial cards. I also fixed a crash on phones, made modules retry when a stale cached copy fails to load, and moved the stylesheet onto shared color variables.
+The internal web app a university chemistry research lab runs on. In the owner's codebase, I tied instrument usage logs to bookings behind a safety sign-off, built an admin approval flow for chemical categories (Apps Script and PostgreSQL, with backend tests), and redesigned 13 pages and the member guide for desktop and phone, a style the owner reused on three admin pages.
 Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11 pull requests, then ~45 direct commits
 
 <a href="https://yuhruh.github.io/#projects" target="_blank">Two-minute before/after video on my portfolio</a> (demo data; the code is private)
