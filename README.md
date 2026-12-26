@@ -10,9 +10,9 @@ Experienced in consolidating business logic, improving webhook and background-jo
 
 Previously spent 10 years in international process and R&D engineering, bringing strong root-cause analysis, data-driven problem-solving, and cross-functional collaboration.
 
-✅ **Available now** · 📍 **Taiwan** GMT+8 · 🕘 **7–8 h** EU overlap (09:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B** or Taiwan EOR · ✈️ **No visa** needed
+✅ **Available now** · 📍 **Taiwan** UTC+8 · 🕘 **8 h** EU overlap (08:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B**, Taiwan EOR or direct employment · ✈️ **No relocation** or visa needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261219.4" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261226.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 <img src="./contributions.svg" alt="GitHub contributions, last 12 months" width="100%">
 
@@ -24,28 +24,28 @@ Previously spent 10 years in international process and R&D engineering, bringing
 
 ## 💼 Now
 
-**Full-Stack Software Engineer**, early-stage US startup (independent contractor, remote), since 2026.07. ~20–50 person team, consumer app on web, iOS and Android, joined mid-project. TypeScript · NestJS · PostgreSQL · React · React Native.
+**Full-Stack Software Engineer**, early-stage US startup (independent contractor, remote), since 2026.07. Production software on web, iOS and Android. TypeScript · NestJS · PostgreSQL · React · React Native.
 
-- **Backend & data model:** NestJS REST endpoints and PostgreSQL schema changes; consolidated business rules that had drifted apart across clients into one server-side resolver; in-app purchases on iOS and Android.
+- **Backend & data model:** NestJS REST endpoints and PostgreSQL schema changes, with business rules kept in one place on the server so API, web and mobile enforce the same logic.
 - **Type-safe contracts:** a TypeScript code-generation pipeline that emits Swift and Kotlin from one schema, replacing hand-maintained type definitions across three platforms.
-- **Integration reliability:** per-device delivery receipts for push notifications; webhook and inbound-email handlers that used to report success while dropping data now surface failures.
-- **Production debugging:** QA-reported bugs owned end to end, from root cause to tested builds on all three platforms.
+- **Integration reliability:** push-notification, webhook and inbound-email handling that tracks delivery and surfaces failures instead of hiding them.
+- **Production debugging:** bugs owned end to end, from root cause to tested builds on web, iOS and Android.
 
 More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfolio</a>.
 
 ## 🚀 Case studies
 
 ### 🏠 Household Tracker (2026.10 – present)
-Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, everyday spending on a month calendar beside the bills, a supplies tracker that forecasts run-out dates, confirms each use in place with Undo and says whether a pack will be used up before it expires, and a fuel log that scans a gas station's e-invoice or needs only the amount paid and the odometer, works out km/L and the real price per litre, and imports years of old fill-ups from another app's backup. In daily use.
-Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,050 tests
+Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, everyday spending on a month calendar beside the bills, a supplies tracker that forecasts run-out dates, confirms each use in place with Undo and says whether a pack will be used up before it expires, and a fuel log that scans a gas station's e-invoice or needs only the amount paid and the odometer, works out km/L and the real price per litre, and imports years of old fill-ups from another app's backup. Usage analytics run on a nightly-built PostgreSQL star schema that stores no IP addresses. In daily use.
+Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,230 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
 **Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data). Account settings, deletions, invitations, Google and Drive links, utility logins and photo uploads are locked for it; everything else works.
 
 ### 🐈 Pet Tracker (2025.12 – present)
-For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, AI-read health records, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
-Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~790 tests
+For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, health records AI-read from photos into a 41-value form, a Today page that puts what needs doing first, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
+Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~900 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
@@ -54,8 +54,8 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 ## 🤝 Collaborative work
 
 ### 🧪 ICCLab lab management system · volunteer contributor (2026.11 – present)
-The internal web app a university chemistry research lab runs on: chemical and supply inventory, instrument booking, safety sign-offs, cleaning rotas, training and a member guide. Working in the owner's codebase, I tied instrument usage logs to bookings behind a safety-sign-off gate, built an admin approval flow for chemical categories (Apps Script backend and PostgreSQL schema, with backend tests), redesigned 13 pages and the header for desktop and phone in one consistent style, which the owner has since carried over to three admin pages, and rebuilt the member guide as topic cards, an orientation board, a graduation roadmap and tutorial cards. I also fixed a crash on phones, made modules retry when a stale cached copy fails to load, and moved the stylesheet onto shared color variables.
-Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11 pull requests, then ~40 direct commits
+The internal web app a university chemistry research lab runs on: chemical and supply inventory, instrument booking, safety sign-offs, cleaning rotas, training and a member guide. Working in the owner's codebase, I tied instrument usage logs to bookings behind a safety-sign-off gate (finishing early frees the rest of the slot), built an admin approval flow for chemical categories (Apps Script backend and PostgreSQL schema, with backend tests), redesigned 13 pages and the header for desktop and phone in one consistent style, which the owner has since carried over to three admin pages, and rebuilt the member guide as topic cards, an orientation board, a graduation roadmap and tutorial cards. I also fixed a crash on phones, made modules retry when a stale cached copy fails to load, and moved the stylesheet onto shared color variables.
+Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11 pull requests, then ~45 direct commits
 
 <a href="https://yuhruh.github.io/#projects" target="_blank">Two-minute before/after video on my portfolio</a> (demo data; the code is private)
 
@@ -86,7 +86,7 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 | --- | --- |
 | **Backend** | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=fff&style=flat) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=fff&style=flat) ![Ruby on Rails](https://img.shields.io/badge/Ruby%20on%20Rails%208-CC0000?logo=rubyonrails&logoColor=fff&style=flat) ![Solid Queue](https://img.shields.io/badge/Solid%20Queue-555?style=flat) ![REST](https://img.shields.io/badge/REST%20APIs-555?style=flat) ![OAuth](https://img.shields.io/badge/OAuth-EB5424?logo=auth0&logoColor=fff&style=flat) ![Google APIs](https://img.shields.io/badge/Gmail%20%2F%20Drive%20APIs-4285F4?logo=google&logoColor=fff&style=flat) ![Nokogiri](https://img.shields.io/badge/Nokogiri-555?style=flat) |
 | **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=flat) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=fff&style=flat) ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=fff&style=flat) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff&style=flat) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=fff&style=flat) |
-| **Data, Infra & Quality** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff&style=flat) ![Railway](https://img.shields.io/badge/Railway-131313?logo=railway&logoColor=fff&style=flat) ![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=000&style=flat) ![Heroku](https://img.shields.io/badge/Heroku-430098?logo=heroku&logoColor=fff&style=flat) ![Sentry](https://img.shields.io/badge/Sentry-362D59?logo=sentry&logoColor=fff&style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff&style=flat) ![Minitest](https://img.shields.io/badge/Minitest-CC342D?style=flat) ![Brakeman](https://img.shields.io/badge/Brakeman-555?style=flat) ![RuboCop](https://img.shields.io/badge/RuboCop-000?logo=rubocop&logoColor=fff&style=flat) ![Firebase Cloud Messaging](https://img.shields.io/badge/Firebase%20Cloud%20Messaging-DD2C00?logo=firebase&logoColor=fff&style=flat) |
+| **Data, Infra & Quality** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=fff&style=flat) ![Railway](https://img.shields.io/badge/Railway-131313?logo=railway&logoColor=fff&style=flat) ![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=000&style=flat) ![Heroku](https://img.shields.io/badge/Heroku-430098?logo=heroku&logoColor=fff&style=flat) ![Sentry](https://img.shields.io/badge/Sentry-362D59?logo=sentry&logoColor=fff&style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=fff&style=flat) ![Minitest](https://img.shields.io/badge/Minitest-CC342D?style=flat) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=fff&style=flat) ![Brakeman](https://img.shields.io/badge/Brakeman-555?style=flat) ![RuboCop](https://img.shields.io/badge/RuboCop-000?logo=rubocop&logoColor=fff&style=flat) ![Firebase Cloud Messaging](https://img.shields.io/badge/Firebase%20Cloud%20Messaging-DD2C00?logo=firebase&logoColor=fff&style=flat) |
 | **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000&style=flat) ![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB&style=flat) ![Hotwire](https://img.shields.io/badge/Hotwire-FFE801?logo=hotwire&logoColor=000&style=flat) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff&style=flat) ![PWA](https://img.shields.io/badge/PWA%20%2F%20Web%20Push-5A0FC8?logo=pwa&logoColor=fff&style=flat) ![ECharts](https://img.shields.io/badge/Apache%20ECharts-AA344D?logo=apacheecharts&logoColor=fff&style=flat) |
 | **AI** | ![Gemini](https://img.shields.io/badge/Gemini%20vision%20API-8E75B2?logo=googlegemini&logoColor=fff&style=flat) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=fff&style=flat) |
 
@@ -99,8 +99,8 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 
 ## 😎 About me
 
-📍 **Location:** Taiwan (GMT+8) · Remote only; open to occasional travel to a European office<br>
-🤝 **Engagement:** Full-time B2B contracting or employment through a Taiwan-supported EOR arrangement · No relocation or visa sponsorship required<br>
+📍 **Location:** Taiwan (UTC+8) · Fully remote; open to occasional European office visits<br>
+🤝 **Engagement:** Full-time, long-term: international B2B contract, Taiwan-supported EOR or your existing Taiwan entity · No relocation or visa sponsorship required<br>
 🎯 **Focus:** Backend or full-stack · TypeScript, NestJS, Ruby on Rails, PostgreSQL<br>
 🧭 **Background:** Building and running my own production apps since 2023 · Software engineer at a US startup since Jul 2026 · 10 years in process and R&D engineering before that<br>
 🗣️ **Languages:** Mandarin (native) · English (professional working) · Japanese (basic)<br>
