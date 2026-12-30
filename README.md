@@ -36,7 +36,7 @@ More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfo
 ## 🚀 Case studies
 
 ### 🏠 Household Tracker (2026.10 – present)
-Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, everyday spending on a month calendar beside the bills, a supplies tracker that forecasts run-out dates, confirms each use in place with Undo and says whether a pack will be used up before it expires, and a fuel log that scans a gas station's e-invoice or needs only the amount paid and the odometer, works out km/L and the real price per litre, and imports years of old fill-ups from another app's backup. Usage analytics run on a nightly-built PostgreSQL star schema that stores no IP addresses. In daily use.
+A shared tracker for bills, spending, supplies and vehicles that replaced my family's Google Sheet. Bills arrive from a utility site and signed e-bill emails and are never added twice, and each member gets one reminder a day even when the job runs twice. It also forecasts when supplies run out and works out km/L from fuel logs. In daily use.
 Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,240 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
@@ -44,7 +44,7 @@ Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,240 tests
 **Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data). Account settings, deletions, invitations, Google and Drive links, utility logins and photo uploads are locked for it; everything else works.
 
 ### 🐈 Pet Tracker (2025.12 – present)
-For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, health records AI-read from photos into a 41-value form, a Today page that puts what needs doing first, time-zone moves on a trip that keep every meal at the time it was typed, food intake compared on cooler and warmer days, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
+A pet-care app for cats and dogs on web, PWA and Android, where owners, caregivers and viewers share one household. It has role-based access, live updates, reminders that fall back across channels, health records read from photos by AI, and a monthly kibble price scraper. In daily use.
 Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~1,040 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
