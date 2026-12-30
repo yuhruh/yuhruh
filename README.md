@@ -12,7 +12,7 @@ Previously spent 10 years in international process and R&D engineering, bringing
 
 ✅ **Available now** · 📍 **Taiwan** UTC+8 · 🕘 **8 h** EU overlap (08:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B**, Taiwan EOR or direct employment · ✈️ **No relocation** or visa needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261226.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261230.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 <img src="./contributions.svg" alt="GitHub contributions, last 12 months" width="100%">
 
@@ -37,15 +37,15 @@ More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfo
 
 ### 🏠 Household Tracker (2026.10 – present)
 Bills pulled in from a utility site and signed e-bill emails, matched to their billing period, and never added twice; one reminder per family member per day, even when the job runs twice; payments that record card discounts, everyday spending on a month calendar beside the bills, a supplies tracker that forecasts run-out dates, confirms each use in place with Undo and says whether a pack will be used up before it expires, and a fuel log that scans a gas station's e-invoice or needs only the amount paid and the odometer, works out km/L and the real price per litre, and imports years of old fill-ups from another app's backup. Usage analytics run on a nightly-built PostgreSQL star schema that stores no IP addresses. In daily use.
-Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,230 tests
+Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,240 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
 
 **Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data). Account settings, deletions, invitations, Google and Drive links, utility logins and photo uploads are locked for it; everything else works.
 
 ### 🐈 Pet Tracker (2025.12 – present)
-For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, health records AI-read from photos into a 41-value form, a Today page that puts what needs doing first, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
-Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~900 tests
+For cats and dogs: one household shared by owners, caregivers and viewers on web, PWA and Android, with role-based access, live updates, reminders that fall back across channels, health records AI-read from photos into a 41-value form, a Today page that puts what needs doing first, time-zone moves on a trip that keep every meal at the time it was typed, food intake compared on cooler and warmer days, a monthly price scraper, and favorite foods ranked by a recency-weighted score against the pet's usual for that type of food. In daily use.
+Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~1,040 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
 
@@ -72,10 +72,10 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 - <a href="https://github.com/dreamshiftdev/dreamshift/pull/2047" target="_blank">dreamshift #2047</a>: CI shellchecks every shell script, found with git instead of a fixed list, including the server scripts that run as root, kit hooks and git hooks; a syntax error in any file now fails the step.
 - <a href="https://github.com/svenfuchs/rails-i18n/pull/1171" target="_blank">svenfuchs/rails-i18n #1171</a>: missing zh-TW keys and translations.
 - <a href="https://github.com/serpapi/serpapi-ruby/pull/48" target="_blank">serpapi/serpapi-ruby #48</a>: corrected the README's async section, since `search_archive` does not block.
+- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches.
 - <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4147" target="_blank">GitNexus #4147</a>: replace scattered `console.log` calls with a dev-only debug logger.
 
 **In review**
-- <a href="https://github.com/abhigyanpatwari/GitNexus/pull/4152" target="_blank">GitNexus #4152</a>: restore web chat history across page reloads and repository switches; CI passed, waiting for the maintainer's review.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/8" target="_blank">serpapi-cpp #8</a>: README install steps and supported C++ versions, plus a CI fix so tests that call the live API skip on fork PRs instead of failing without a key; the maintainer confirmed the changes.
 - <a href="https://github.com/serpapi/serpapi-cpp/pull/13" target="_blank">serpapi-cpp #13</a>: follow-up the maintainer asked for in #8, rewriting the README's Docker section around the rake tasks CI runs.
 - <a href="https://github.com/serpapi/serpapi-javascript/pull/61" target="_blank">serpapi-javascript #61</a>: remove leftovers of the removed engine types from the docs.
