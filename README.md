@@ -26,17 +26,17 @@ Previously spent 10 years in international process and R&D engineering, bringing
 
 **Full-Stack Software Engineer**, early-stage US startup (independent contractor, remote), since 2026.07. Production software on web, iOS and Android. TypeScript · NestJS · PostgreSQL · React · React Native.
 
-- **Backend & data model:** NestJS REST endpoints and PostgreSQL schema changes, with business rules kept in one place on the server so API, web and mobile enforce the same logic.
-- **Type-safe contracts:** a TypeScript code-generation pipeline that emits Swift and Kotlin from one schema, replacing hand-maintained type definitions across three platforms.
-- **Integration reliability:** push-notification, webhook and inbound-email handling that tracks delivery and surfaces failures instead of hiding them.
-- **Production debugging:** bugs owned end to end, from root cause to tested builds on web, iOS and Android.
+- **Backend & data model:** design NestJS REST endpoints and PostgreSQL schemas, centralizing business rules so API, web, and mobile enforce consistent logic.
+- **Type-safe contracts:** built a TypeScript code generator that produces Swift and Kotlin types from one schema, eliminating manually maintained definitions across three platforms.
+- **Integration reliability:** build push-notification, webhook, and inbound-email workflows with delivery tracking and visible failure reporting.
+- **How I work:** document root causes and fix plans; use Claude Code to draft changes in parallel, then review every diff and verify web, iOS, and Android builds before opening PRs.
 
 More on my <a href="https://yuhruh.github.io/#experience" target="_blank">portfolio</a>.
 
 ## 🚀 Case studies
 
 ### 🏠 Household Tracker (2026.10 – present)
-A shared tracker for bills, spending, supplies and vehicles that replaced my family's Google Sheet. Bills arrive from a utility site and signed e-bill emails and are never added twice, and each member gets one reminder a day even when the job runs twice. It also forecasts when supplies run out and works out km/L from fuel logs. In daily use.
+A shared tracker for bills, spending, supplies and vehicles that replaced my family's Google Sheet. It retrieves gas bills from the utility's site and signed e-bills via the Gmail API, recording each once per billing period. Unique-index locks keep reminders to one a day per member. It also forecasts supplies and parses fuel e-invoices for km/L. In daily use.
 Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,240 tests
 
 <a href="https://yuhruh.github.io/projects/household-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/HouseHold_Notification" target="_blank">Code</a> · <a href="https://github.com/yuhruh/HouseHold_Notification/tree/main/docs/adr" target="_blank">Design decisions (6 ADRs)</a>
@@ -44,7 +44,7 @@ Rails 8.1 · PostgreSQL · Solid Queue · Web Push · Gmail API · ~1,240 tests
 **Try it:** <a href="https://household-tracker.up.railway.app" target="_blank">live app</a>, no sign-up needed. Demo account `demo@example.com` / `JFhKym4aj4Cv` (a sample household with made-up data). Account settings, deletions, invitations, Google and Drive links, utility logins and photo uploads are locked for it; everything else works.
 
 ### 🐈 Pet Tracker (2025.12 – present)
-A pet-care app for cats and dogs on web, PWA and Android, where owners, caregivers and viewers share one household. It has role-based access, live updates, reminders that fall back across channels, health records read from photos by AI, and a monthly kibble price scraper. In daily use.
+A pet-care app for cats and dogs on web, PWA and Android, where owners, caregivers and viewers share one household. It has role-based sharing with live updates, a one-tap travel mode, reminders that fall back from Android push to LINE to email, health-checkup photos turned into validated records by Gemini vision, and a monthly price scraper that alerts on layout changes. In daily use.
 Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Nokogiri · ~1,040 tests
 
 <a href="https://yuhruh.github.io/projects/pet-tracker/" target="_blank">Case study</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4" target="_blank">Code</a> · <a href="https://github.com/yuhruh/Pet_Feeding_Tracker_v4/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a>
@@ -54,7 +54,7 @@ Rails 8.1 · PostgreSQL · Hotwire Native (Kotlin) · Firebase · Gemini · Noko
 ## 🤝 Collaborative work
 
 ### 🧪 ICCLab lab management system · volunteer contributor (2026.11 – present)
-The internal web app a university chemistry research lab runs on. In the owner's codebase, I tied instrument usage logs to bookings behind a safety sign-off, built an admin approval flow for chemical categories (Apps Script and PostgreSQL, with backend tests), and redesigned 13 pages and the member guide for desktop and phone, a style the owner reused on three admin pages.
+The internal web app a university chemistry research lab runs on. In the owner's codebase, I integrated instrument-usage logs with bookings behind a safety sign-off gate, built a tested chemical-category approval workflow, and redesigned 13 pages and the member guide for desktop and mobile; the owner reused the design on three admin pages.
 Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11 pull requests, then ~45 direct commits
 
 <a href="https://yuhruh.github.io/#projects" target="_blank">Two-minute before/after video on my portfolio</a> (demo data; the code is private)
@@ -92,9 +92,9 @@ Google Apps Script · JavaScript · CSS · PostgreSQL (Supabase) · Vercel · 11
 
 ## 🧭 Before software
 
-- **Software Engineering Training & Independent Product Development (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program (2019.04 – 2025.11, part-time while working, full-time from 2023.05) and built Household Tracker and Pet Tracker.
-- **Isola Group, Global Process Engineer (2018–2023):** led international product development across Taiwan, Germany and the U.S., coordinating R&D, production and customer teams across time zones; traced production defects and process bottlenecks to their root causes and made the fixes last.
-- **Nan Ya Plastics, R&D → QA → Technical Support Engineer (2013–2017):** copper-foil quality project with an NT$3.0M/month revenue increase; a new measurement method that cut deviation 60%; 10 patent specifications across Asia-Pacific.
+- **Software Engineering Training & Independent Product Development (2023.05 – 2026.06):** completed Launch School's mastery-based software engineering program (2019.04 – 2025.11, part-time while working, full-time from 2023.05) and built Pet Tracker.
+- **Isola Group, Global Process Engineer (2018–2023):** led product development across Taiwan, Germany, and the US; identified defect root causes and made lasting fixes via SAP BOM changes.
+- **Nan Ya Plastics, R&D → QA → Technical Support Engineer (2013–2017):** led a copper-foil quality project that increased revenue by NT$3.0M/month; introduced a measurement method that reduced deviation by 60%; drafted 10 Asia-Pacific patent specifications.
 - **Education:** M.S. Chemistry, National Taiwan University · B.S. Chemistry, National Tsing Hua University
 
 ## 😎 About me
