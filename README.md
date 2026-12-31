@@ -12,7 +12,7 @@ Previously spent 10 years in international process and R&D engineering, bringing
 
 ✅ **Available now** · 📍 **Taiwan** UTC+8 · 🕘 **8 h** EU overlap (08:00–16:00 CET / 09:00–17:00 CEST) · 📄 **B2B**, Taiwan EOR or direct employment · ✈️ **No relocation** or visa needed
 
-🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261230.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
+🌐 <a href="https://yuhruh.github.io" target="_blank">Portfolio</a> · 📄 <a href="https://yuhruh.github.io/resume.pdf?v=20261231.1" target="_blank">Résumé</a> · 💼 <a href="https://www.linkedin.com/in/yuruhuang/" target="_blank">LinkedIn</a> · ✉️ <a href="mailto:yuhruhgrape@gmail.com">Email</a>
 
 <img src="./contributions.svg" alt="GitHub contributions, last 12 months" width="100%">
 
